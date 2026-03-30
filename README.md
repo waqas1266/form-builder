@@ -108,7 +108,7 @@ type Section = {
   id: string;
   title?: string;
   info?: string;
-  columns: 1 | 2 | 3 | 4;
+  columns: 1 | 2 | 3;
   fields: Field[];
   showTitle?: boolean;
   showInfo?: boolean;

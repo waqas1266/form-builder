@@ -17,7 +17,7 @@ import {NumberInput} from "./Fields/NumberInput";
      duplicateField: (id: string) => void;
  };
  
- export default function SortableField({
+ export function SortableField({
                                            field,
                                            columns,
                                            isSelected,

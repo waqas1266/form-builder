@@ -11,7 +11,7 @@ type Props = {
     duplicateField: (id: string) => void;
 };
 
-export default function SettingsPanel({
+export function SettingsPanel({
                                           field,
                                           updateField,
                                           deleteField,

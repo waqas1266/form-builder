@@ -71,7 +71,7 @@ export default function FormRenderer({
                                 if (field.width === 'half') return clamp(Math.floor(sec.columns/2), 1, sec.columns);
                                 return sec.columns;
                             })();
-                            const spanClass = span === 4 ? 'md:col-span-4' : span === 3 ? 'md:col-span-3' : span === 2 ? 'md:col-span-2' : 'md:col-span-1';
+                            const spanClass = span === 3 ? 'md:col-span-3' : span === 2 ? 'md:col-span-2' : 'md:col-span-1';
                             return (
                                 <div key={field.id} className={`col-span-1 ${spanClass}`}>
                                     <FieldRenderer

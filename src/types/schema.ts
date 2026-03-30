@@ -77,7 +77,7 @@ export type Section = {
     id: string,
     title?: string,
     info?: string,
-    columns: 1 | 2 | 3 | 4,
+    columns: 1 | 2 | 3,
     fields: Field[],
     showTitle?: boolean,
     showInfo?: boolean,
@@ -91,3 +91,5 @@ export type FormSchema = {
 export type FormValues = Record<string, any>
 
 export type DependencyGraph = Record<string, string[]>;
+
+export type { FieldType };
