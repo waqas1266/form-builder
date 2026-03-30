@@ -15,14 +15,16 @@ A powerful, drag-and-drop form builder component built with React, TypeScript, a
 ## Installation
 
 ```bash
-npm install @dnd-kit/core @dnd-kit/sortable @dnd-kit/utilities lucide-react
+npm install @waqas1266/form-builder
 ```
+
+**Peer Dependencies:** This package requires React 18+ and React DOM. Make sure your project has them installed.
 
 ## Quick Start
 
 ```tsx
 import React from 'react';
-import { Builder } from './path/to/Builder';
+import { Builder } from '@waqas1266/form-builder';
 
 function App() {
   const handleAction = (action: string, data?: any) => {
